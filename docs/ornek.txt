@@ -1,0 +1,45 @@
+# ABC Şirketi - İnsan Kaynakları Politikaları
+
+## Çalışma Saatleri
+ABC Şirketi'nde haftalık çalışma saati 45 saattir. Çalışanlar hafta içi 09:00 - 18:00 saatleri arasında çalışmaktadır. Öğle arası 12:00 - 13:00 saatleri arasındadır. Esnek çalışma saatleri uygulaması kapsamında çalışanlar 08:00 - 10:00 arasında işe başlayabilir ve buna göre 17:00 - 19:00 arasında mesai bitirebilir.
+
+## Yıllık İzin
+Çalışanların yıllık izin hakkı 14 iş günüdür. 5 yıl ve üzeri çalışanlar için bu süre 20 iş gününe çıkar. İzinler en az 1 hafta önceden yönetici onayı ile planlanmalıdır.
+
+## Uzaktan Çalışma
+Haftada en fazla 2 gün uzaktan çalışma yapılabilir. Uzaktan çalışma günleri bir önceki hafta Cuma gününe kadar yöneticiye bildirilmelidir.
+
+## Performans Değerlendirme
+Performans değerlendirmeleri yılda 2 kez (Haziran ve Aralık) yapılır. Değerlendirme kriterleri: iş kalitesi, takım çalışması, zaman yönetimi ve inisiyatif kullanımı.
+
+## Eğitim ve Gelişim
+Her çalışanın yıllık eğitim bütçesi 5.000 TL'dir. Teknik eğitimler, sertifika programları ve konferans katılımları bu bütçeden karşılanır.
+
+## Maaş ve Yan Haklar
+Maaş ödemeleri her ayın 15'inde yapılır. Yan haklar: özel sağlık sigortası, yemek kartı (günlük 150 TL), ulaşım desteği (aylık 1.000 TL) ve performans primi (yıllık 2 maaşa kadar).
+
+## Kıdem Tazminatı
+Kıdem tazminatı, çalışanın en az 1 yıl çalışmış olması durumunda, her yıl için 30 günlük brüt maaşı üzerinden hesaplanır.
+
+## İşe Alım Süreci
+İşe alım süreci 4 aşamadan oluşur: ön başvuru değerlendirme, teknik mülakat, İK mülakatı ve referans kontrolü. Süreç ortalama 2-3 hafta sürer.
+
+## Şirket Değerleri
+ABC Şirketi'nin temel değerleri: yenilikçilik, dürüstlük, takım ruhu, müşteri odaklılık ve sürdürülebilirlik.
+
+# ABC Şirketi - Bilgi Teknolojileri Politikaları
+
+## Şifre Politikası
+Şifreler en az 8 karakter, büyük harf, küçük harf, rakam ve özel karakter içermelidir. Şifreler 90 günde bir değiştirilmelidir. Son 5 şifre tekrar kullanılamaz.
+
+## VPN Kullanımı
+Uzaktan çalışanlar şirket kaynaklarına erişim için VPN kullanmak zorundadır. VPN bağlantısı iki faktörlü doğrulama ile korunmaktadır.
+
+## Veri Güvenliği
+Müşteri verileri kesinlikle şirket dışına çıkarılamaz. Tüm hassas veriler AES-256 ile şifrelenmelidir. Veri ihlali durumunda 24 saat içinde BT departmanına bildirim yapılmalıdır.
+
+## Yazılım Geliştirme Standartları
+Tüm yazılım projeleri Git versiyon kontrol sistemi ile yönetilir. Kod incelemesi (code review) zorunludur. Her commit mesajı Türkçe veya İngilizce olarak açıklayıcı yazılmalıdır.
+
+## Destek Talepleri
+BT destek talepleri Jira üzerinden takip edilir. Öncelik seviyeleri: Acil (4 saat), Yüksek (8 saat), Normal (24 saat), Düşük (48 saat).
